@@ -28,10 +28,14 @@ Implicit input takes no additional arguments.
 **alt** : use an alternative display; if false, it's just an **input field**, otherwise it's a **slider** between min and max, default = **false**.
 
 ***
-**LIST args :** (*std::vector<std::string>>* **values**)
+**LIST args :** (*int* **selected**, *std::vector\<std::string\>* **values**)
+
+**selected** : the default selected item in the list, starting at 0.
+**values** : list of the different items. e.g. : {'item1', 'item2', …).
 
 ***
 **PATH args :**
+
 
 ***
 **REAL args :** (*float* **value**, *float* **min**, *float* **max**, *bool* **alt**, *float* **step**, ...)
@@ -44,8 +48,11 @@ Implicit input takes no additional arguments.
 ***
 **STRING args :**
 
+
 ***
 **SHAPE args :**
+
+Shape input takes no additional arguments.
 
 ***
 **FIELD args :**
@@ -62,6 +69,8 @@ Implicit input takes no additional arguments.
 Undef is a special type compatible with all others to allow the use of very special I/Os. It has no arguments.
 
 ## Outputs
+
+
 
 ## Types
 
