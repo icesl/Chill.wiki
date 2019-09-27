@@ -35,7 +35,7 @@ Implicit input takes no additional arguments.
 **value** : the default value when the node is created, default = **0.0F** \
 **min** : the minimum value, default = **std::numeric_limits\<*float*\>().min()** \
 **max** : the maximum value, default = **std::numeric_limits\<*float*\>().max()** \
-**alt** : use an alternative display; if false, it's just an **input field**, otherwise it's a **slider** between min and max, default = **false**.
+**alt** : use an alternative display; if false, it's just an **input field**, otherwise it's a **slider** between min and max, default = **false**.\
 **step** : step the value change when "sliding".
 
 ***
@@ -58,7 +58,7 @@ Not used for now.
 **values** : the default values when the node is created, default = **{0.0, 0.0, 0.0}** \
 **min** : the minimum value, default = **std::numeric_limits\<*float*\>().min()** \
 **max** : the maximum value, default = **std::numeric_limits\<*float*\>().max()** \
-**alt** : use an alternative display; if false, it's just an **input field**, otherwise it's a **slider** between min and max, default = **false**.
+**alt** : use an alternative display; if false, it's just an **input field**, otherwise it's a **slider** between min and max, default = **false**.\
 **step** : step the value change when "sliding".
 
 ***
