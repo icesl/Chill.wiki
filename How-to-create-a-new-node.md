@@ -1,4 +1,6 @@
-#Add an Input
+Creating
+
+# Add an Input
 The general definition of a new input is as following:
 
 ```lua
@@ -12,3 +14,10 @@ For more information about the parameters, see [node Inputs](./Inputs).
 > ```lua
 > var = data('var name', 'var_type', args)
 > ```
+
+# Add an Output
+The general definition of a new output is as following:
+
+```lua
+output('output name', 'output_type', value)
+```
